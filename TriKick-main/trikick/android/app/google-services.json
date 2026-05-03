@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "312259414101",
+    "project_id": "trikick-70c70",
+    "storage_bucket": "trikick-70c70.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:312259414101:android:a31d2126a1db8124212cdc",
+        "android_client_info": {
+          "package_name": "com.example.untitled"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVdsZsbIVb1ZxWCpYFbqGEPBGsl1d_fi4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
